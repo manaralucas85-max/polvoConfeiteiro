@@ -1,0 +1,6 @@
+{
+  "name": "Polvo Confeiteiro Studio",
+  "description": "Estúdio 3D de feltro para episódios infantis de culinária do Polvo Confeiteiro, com mapa de tentáculos, fila de ações, áudio procedural, gerador de SEO e gravação 1920x1080.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

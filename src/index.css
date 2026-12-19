@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #2f1c27;
+    font-family: var(--font-sans);
+    color: #3a2d3a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.dock-scroll::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+
+.dock-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dock-scroll::-webkit-scrollbar-thumb {
+  background: rgba(90, 58, 92, 0.25);
+  border-radius: 9999px;
+}
+
+.dock-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(90, 58, 92, 0.45);
+}
+
+input[type="range"].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(90, 58, 92, 0.16);
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #e03274;
+  border: 2px solid #fff8ee;
+  cursor: pointer;
+}
+
+input[type="range"].studio-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #e03274;
+  border: 2px solid #fff8ee;
+  cursor: pointer;
+}
